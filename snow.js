@@ -30,7 +30,7 @@ document.addEventListener("DOMContentLoaded", function () {
        ];
    
     // Quantidade de códigos
-    const quantidadeCodigo = 70;
+    const quantidadeCodigos = 70;
 
     // Criação dos códigos
     for (let i = 0; i < quantidadeCodigos; i++) {
@@ -61,7 +61,7 @@ document.addEventListener("DOMContentLoaded", function () {
             (Math.random() * 0.45 + 0.2).toFixed(2); 
 
         // Adiciona à tela
-        Container.appendChild(codigo);
+        container.appendChild(codigo);
 
     }
 
