@@ -30,7 +30,7 @@ document.addEventListener("DOMContentLoaded", function () {
        ];
    
     // Quantidade de códigos
-    const quantidadeFlocos = 70;
+    const quantidadeCodigo = 70;
 
     // Criação dos códigos
     for (let i = 0; i < quantidadeCodigos; i++) {
